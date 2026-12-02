@@ -6,8 +6,8 @@
         "enable_rewarded": true,
         "enable_banner": true,
         "game_overs_per_ad": 2,
-        "minimum_seconds_between_ads": 90,
-        "retry_delay_seconds": 60,
+        "minimum_seconds_between_ads": 0,
+        "retry_delay_seconds": 10,
         "use_test_ads": true
     },
     "game_center": {
