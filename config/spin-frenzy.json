@@ -8,7 +8,7 @@
         "game_overs_per_ad": 2,
         "minimum_seconds_between_ads": 0,
         "retry_delay_seconds": 10,
-        "use_test_ads": true
+        "use_test_ads": false
     },
     "game_center": {
         "enabled": true,
