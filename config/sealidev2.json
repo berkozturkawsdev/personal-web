@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "ads": {
+        "enabled": true,
+        "use_test_ads": true,
+        "enable_banner": true,
+        "enable_interstitial": true,
+        "enable_rewarded": true,
+        "unity_ios_game_id": "YOUR_GAME_ID",
+        "unity_ios_banner_id": "YOUR_BANNER_ID",
+        "unity_ios_interstitial_id": "YOUR_INTERSTITIAL_ID",
+        "unity_ios_rewarded_id": "YOUR_REWARDED_ID"
+    },
+    "game_center": {
+        "enabled": true,
+        "leaderboard_id": "sealide_high_score"
+    }
+}
