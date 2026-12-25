@@ -9,7 +9,11 @@
         "unity_ios_game_id": "800419902",
         "unity_ios_banner_id": "BP_Banner_iOS",
         "unity_ios_interstitial_id": "BP_Interstitial_iOS",
-        "unity_ios_rewarded_id": "BP_Rewarded_iOS"
+        "unity_ios_rewarded_id": "BP_Rewarded_iOS",
+        "unity_android_game_id": "800559468",
+        "unity_android_banner_id": "BP_Banner_Android",
+        "unity_android_interstitial_id": "BP_Interstitial_Android",
+        "unity_android_rewarded_id": "BP_Rewarded_Android"
     },
     "game_center": {
         "enabled": true,
