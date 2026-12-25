@@ -2,7 +2,7 @@
     "version": 1,
     "ads": {
         "enabled": true,
-        "use_test_ads": true,
+        "use_test_ads": false,
         "enable_banner": true,
         "enable_interstitial": true,
         "enable_rewarded": true,
