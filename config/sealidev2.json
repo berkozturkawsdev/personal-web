@@ -18,5 +18,9 @@
     "game_center": {
         "enabled": true,
         "leaderboard_id": "sealide_high_score"
+    },
+    "play_games": {
+        "enabled": true,
+        "leaderboard_id": "CggI9J-lg1gQAhAB"
     }
 }
